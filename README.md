@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 文字数カウントツール
 
-## Getting Started
+ブラウザ上で動作する、リアルタイム文字数カウントツールです。
+SEOライティング、SNS投稿、レポート作成などに役立つ機能を搭載しています。
 
-First, run the development server:
+## 主な機能
+
+- **リアルタイムカウント**: 文字数、スペースなし文字数、行数、バイト数（UTF-8）
+- **詳細分析**: 文字種別（漢字・ひらがな・カタカナ・英数）、読了時間予測
+- **SNS制限チェック**: X (旧Twitter)、Instagram、YouTube等の上限チェック
+- **テキスト整形**: スペース除去、改行除去、全角/半角変換
+- **プライバシー保護**: 入力データはすべてブラウザ内で処理され、サーバーに送信・保存されることは一切ありません。
+
+## 動作環境
+
+- Node.js (推奨バージョン: LTS)
+
+## ローカルでの実行方法
+
+以下のコマンドでプロジェクトをセットアップし、実行してください。
 
 ```bash
+# 依存関係のインストール
+npm install
+
+# 開発サーバーの起動
 npm run dev
-# or
+# または
 yarn dev
-# or
+# または
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで [http://localhost:3000](http://localhost:3000) にアクセスするとツールが表示されます。
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 技術構成
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **フレームワーク**: Next.js (App Router)
+- **ライブラリ**: React
+- **スタイリング**: Vanilla CSS (CSS Variables)
 
-## Learn More
+## セキュリティに関する注意
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- 本プロジェクトのソースコードには機密情報（APIキーなど）は含まれていません。
+- AdSense ID等は環境変数または設定ファイルで管理することを推奨します。
